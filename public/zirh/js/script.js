@@ -149,7 +149,7 @@
   // 4. Program sekmeleri
   var ACTIVE = 'px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-cyber-cyan text-slate-950 shadow-lg cursor-pointer';
   var PASSIVE = 'px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white cursor-pointer';
-  var tabs = ['main', 'ctf', 'workshops'];
+  var tabs = ['main', 'ctf'];
   tabs.forEach(function (name) {
     var btn = document.getElementById('tab-' + name);
     if (!btn) return;
