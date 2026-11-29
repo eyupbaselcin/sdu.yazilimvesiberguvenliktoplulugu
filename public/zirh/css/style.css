@@ -54,3 +54,12 @@ html.gomulu.acik,html.gomulu.acik body{background:#F4F7FB}
 /* Tema düğmesi (ayrı sayfa menüsü) */
 #temaBtn .fa-sun{display:inline-block}#temaBtn .fa-moon{display:none}
 html.acik #temaBtn .fa-sun{display:none}html.acik #temaBtn .fa-moon{display:inline-block}
+
+/* CTF başvuru butonu */
+.ctf-basvuru-btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:1rem;background:#00F0FF;color:#020617;font-weight:800;font-size:1rem;box-shadow:0 0 22px rgba(0,240,255,.35);transition:transform .2s,box-shadow .2s,background .2s}
+.ctf-basvuru-btn:hover{background:#67E8F9;box-shadow:0 0 32px rgba(0,240,255,.6);transform:translateY(-2px)}
+.ctf-basvuru-btn__ok{font-size:.8rem;opacity:.7}
+.ctf-basvuru-not{margin-top:.75rem;font-size:.8rem;color:#94A3B8}
+html.acik .ctf-basvuru-btn{background:#0891B2;color:#fff;box-shadow:0 8px 22px -8px rgba(8,145,178,.6)}
+html.acik .ctf-basvuru-btn:hover{background:#0E7490}
+html.acik .ctf-basvuru-not{color:#475569}
